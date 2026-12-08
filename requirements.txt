@@ -1,0 +1,3 @@
+streamlit>=1.30
+# Optional, only for the local LLM planner (CPU build works everywhere; see README for GPU):
+# llama-cpp-python
